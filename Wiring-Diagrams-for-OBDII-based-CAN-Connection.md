@@ -11,5 +11,9 @@ In the OBDII Pin out provided below, we will be focusing on pins 6 and 14, as th
 ![image](https://github.com/T20A026/Capstone/assets/70958837/a76b100d-9658-4d17-a0a0-7bb02fa9d29f)
 
 
+**Example CAN Bus network**
+
+![101_CAN_1-architecture](https://github.com/T20A026/Capstone/assets/70958837/c82c934f-3802-417b-b0c5-aa62e1ac884a)
+
 
 
