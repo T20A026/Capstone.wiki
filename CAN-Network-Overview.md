@@ -10,3 +10,7 @@ There are two standard formats for CAN packets, the base format (CAN2.0A) and th
 
 
 The Above information is take from SparkFuns overview of the CAN networking Protocol
+
+**Example CAN Bus network**
+
+![101_CAN_1-architecture](https://github.com/T20A026/Capstone/assets/70958837/c82c934f-3802-417b-b0c5-aa62e1ac884a)
