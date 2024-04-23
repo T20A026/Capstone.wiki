@@ -67,23 +67,15 @@ sudo ip link set can0 up type can bitrate 1000000
 sudo ifconfig can0 txqueuelen 65536
 ```
 
-### View ifconfig
-
-To view ifconfig, run:
-
-```bash
-ifconfig
-```
-
 ### Loopback Mode Testing
 
-To perform loopback mode testing, first install can-utils:
+To perform loopback mode testing, first install can-utils. This package is important as it contains the tools the system needs to use a can network interface. 
 
 ```bash
 sudo apt-get install can-utils
 ```
 
-Then, open can0 and enable loopback mode:
+Then, open can0 and enable loopback mode with the following commands one at a time. Note the current bitrate is just for testing, and will have to be changed to match the bitrate that the CAN network we will be capturing from will be running. There can be many different speeds used in modern cars.
 
 ```bash
 sudo ip link set can0 down
@@ -91,11 +83,24 @@ sudo ip link set can0 type can bitrate 1000000 loopback on
 sudo ip link set can0 up type can bitrate 1000000
 ```
 
-Open two terminal windows and test can0 self-loopback:
+Open two terminal windows and test can0 self-loopback, by running each of the two following commands, one in each window, in the following order, to start connecting, and the send a test message. If everything is configured correctly, then you should see the message from the sent side get listed on the dump side. 
 
 ```bash
 candump can0
 cansend can0  000#11.22.33.44
 ```
 
-Open Can: https://www.kernel.org/doc/Documentation/networking/can.txt 
+### Set Can interface up, set bit-rate, and set to listen only:
+
+Make sure you have the bit-rate set to the proper speed or you will experience issues with capturing. It is important to use listen only as this will prevent the can hat from trying to send reply messages to the vehicle, which can cause it to have troubles if the header ID of the hat is the same as a module in the car. In my case with the Saab 9-3, it caused the ABS module to shut off, and separate from the network presumably due to it sharing a header ID.
+
+```sudo ip link set can0 up type can bitrate 10500 listen-only on```
+
+### Capture from can interface with tshark and write out to file
+
+Now running the following command, will start tshark, as we installed earlier. This sets it to the can interface and writes the outputs of the collected messages, to a .pcap file, which can be viewed in Wireshark a much easier tool to navigate on a desktop computer. 
+
+```sudo tshark -i can0 -w /opt/captures/capture.pcap```
+
+
+
