@@ -1,3 +1,34 @@
+# Installing Raspbian OS
+
+1. Download Raspberry Pi Imager
+First, you need to download the Raspberry Pi Imager. You can download it from the official Raspberry Pi website.
+
+2. Install Raspberry Pi Imager
+After downloading, install the Raspberry Pi Imager on your computer. The installation process is straightforward and similar to other software.
+
+3. Insert Micro SD Card
+Insert your micro SD card into your computer. Make sure your computer recognizes it.
+
+4. Launch Raspberry Pi Imager
+Open the Raspberry Pi Imager application.
+
+5. Choose OS
+Click on the ‘CHOOSE OS’ button. A list of available operating systems will appear. Select ‘Raspberry Pi OS (other)’, then select ‘Raspberry Pi OS Full (32-bit)’.
+
+6. Choose SD Card
+Next, click on the ‘CHOOSE SD CARD’ button. A list of available drives will appear. Select your micro SD card from the list.
+
+7. Write
+After selecting the OS and SD card, click on the ‘WRITE’ button. The imager will then write the Raspberry Pi OS onto the SD card. This process may take a while.
+
+8. Eject SD Card
+Once the writing process is complete, eject the micro SD card from your computer.
+
+9. Insert SD Card into Raspberry Pi
+Finally, insert the micro SD card into your Raspberry Pi. You can now boot up your Raspberry Pi with the newly installed Raspberry Pi OS.
+
+Please note that all data on the micro SD card will be erased during this process. Make sure to back up any important data before proceeding.
+
 
 
 # CAN Hat Setup with the LGPIO Library
@@ -89,6 +120,17 @@ Open two terminal windows and test can0 self-loopback, by running each of the tw
 candump can0
 cansend can0  000#11.22.33.44
 ```
+
+### Software Requirements for the packet capture.
+
+Please run the following commands to install some tools we will need
+
+```sudo apt-get update```
+
+```sudo apt-get install tshark```
+
+This Updates the system packages, and installs our command line network traffic sniffer, tshark.
+
 
 ### Set Can interface up, set bit-rate, and set to listen only:
 
