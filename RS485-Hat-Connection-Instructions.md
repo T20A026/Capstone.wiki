@@ -12,7 +12,7 @@ To set up lgpio on your Raspberry Pi, follow these steps:
     sudo make install
     ```
 
-2. For more information, refer to the [official website](https://github.com/gpiozero/lg).
+2. For more information, refer to the [official Waveshare website](https://github.com/gpiozero/lg).
 
 ## Python Setup
 
