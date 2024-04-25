@@ -102,5 +102,8 @@ Now running the following command, will start tshark, as we installed earlier. T
 
 ```sudo tshark -i can0 -w /opt/captures/capture.pcap```
 
+Now that this file has been generated, you can make more captures if you would like. When ready to read the files simply power down the pi, and remove the micro SD card. Now you can connect the SD card to a PC, and copy the file off. This file can be read using a tool called Wireshark. Wireshark is a free tool used to capture and analyze network traffic, and functions much like the tool we used above called tshark. Simple install Wireshark, and then use file > open, to view the .pcap file, and analyze the results. Here you can see the headers and content of the messages running on the system, and is your starting point for breaking down, and comparing the headers to their respective parent modules. 
+
+These messages will vary between the CAN bus, Make, Module, Year, of the vehicle, and depending in this there could already be someone who has decoded a portion of the messages. From here you can run wild. Knowing what the car is running, and what data it is passing on the network. Weather you are diagnosing issues, or you are creating custom functions. 
 
 
