@@ -1,6 +1,6 @@
 
 
-# CAN Hat Settup with the lgpio Library
+# CAN Hat Setup with the LGPIO Library
 
 To set up lgpio on your Raspberry Pi, follow these steps:
 
