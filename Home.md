@@ -7,7 +7,7 @@ Click the Following links to access wiki pages!
 
 ### [Setup Instructions](https://github.com/T20A026/Capstone/wiki/RS485-Hat-Connection-Instructions)
 
-### [Reference Articals](https://github.com/T20A026/Capstone/wiki/References)
+### [Reference Articles](https://github.com/T20A026/Capstone/wiki/References)
 
 ### [Wiring Diagrams](https://github.com/T20A026/Capstone/wiki/Wiring-Diagrams-for-OBDII-based-CAN-Connection)
 
